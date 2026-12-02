@@ -1,0 +1,6 @@
+name: Vjail
+version: '${version}'
+
+main: com.eastcompany.eastsub.vjail.Vjail
+api-version: '26.3'
+load: POSTWORLD
